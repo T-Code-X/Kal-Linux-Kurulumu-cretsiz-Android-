@@ -1,0 +1,1 @@
+# Kal-Linux-Kurulumu-cretsiz-Android-
